@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+networkx
+ipywidgets
+# for running the notebooks outside Colab
+jupyter

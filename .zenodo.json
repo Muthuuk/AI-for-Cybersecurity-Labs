@@ -1,0 +1,29 @@
+{
+  "title": "AI for Cybersecurity: Practical Python Labs",
+  "upload_type": "software",
+  "description": "<p>Hands-on Google Colab laboratories, one per chapter, accompanying the Springer book Guide to AI for Cybersecurity: Principles, Frameworks, and Practical Implementation by Muthu Ramachandran. Each chapter has a worked lab and a student challenge notebook using open or synthetic data, with no paid services or API keys required.</p>",
+  "creators": [
+    {
+      "name": "Ramachandran, Muthu",
+      "affiliation": "Forti5 Technologies Ltd; CAIDS, University of South Africa",
+      "orcid": "0000-0002-5303-3100"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "cybersecurity",
+    "artificial intelligence",
+    "machine learning",
+    "teaching resources",
+    "Google Colab"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/978-3-032-17367-6",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-book",
+      "scheme": "doi"
+    }
+  ]
+}

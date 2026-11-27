@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+__pycache__/
+*.executed.ipynb
+.DS_Store

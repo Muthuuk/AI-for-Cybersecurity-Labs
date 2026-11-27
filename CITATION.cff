@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these labs, please cite them and the book."
+title: "AI for Cybersecurity: Practical Python Labs"
+type: software
+version: 0.1.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/Muthuuk/AI-for-Cybersecurity-Labs"
+authors:
+  - family-names: Ramachandran
+    given-names: Muthu
+    orcid: "https://orcid.org/0000-0002-5303-3100"
+    affiliation: "Forti5 Technologies Ltd; CAIDS, University of South Africa"
+keywords:
+  - cybersecurity
+  - artificial intelligence
+  - machine learning
+  - teaching resources
+  - Google Colab
+preferred-citation:
+  type: book
+  title: "Guide to AI for Cybersecurity: Principles, Frameworks, and Practical Implementation"
+  authors:
+    - family-names: Ramachandran
+      given-names: Muthu
+  publisher:
+    name: Springer
+  doi: "10.1007/978-3-032-17367-6"
+  year: 2026
