@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for Cybersecurity: Practical Python Labs</title>
+<style>
+  :root { --ink:#12233a; --soft:#46586c; --bg:#f5f8fb; --line:#d3dee8; --blue:#1557a6; --blue-d:#0e3f7a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",Arial,sans-serif; font-size:18px; line-height:1.55; color:var(--ink); background:var(--bg); }
+  header { background:var(--ink); color:#fff; padding:28px 20px; }
+  header div, main, footer { max-width:1080px; margin:0 auto; }
+  header h1 { margin:0 0 6px; font-size:30px; }
+  header p { margin:0; color:#c7d6e5; }
+  main { padding:20px; }
+  .how { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 22px; margin:0 0 20px; }
+  .how ol { margin:8px 0 0; padding-left:22px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; display:flex; flex-direction:column; }
+  .card.off { background:#eef2f6; }
+  .card h2 { font-size:20px; margin:2px 0 8px; }
+  .card p { margin:0 0 12px; }
+  .num { font-weight:700; color:var(--blue-d); font-size:15px; letter-spacing:.04em; text-transform:uppercase; }
+  .row { margin-top:auto !important; }
+  a.btn { display:inline-block; font-weight:600; text-decoration:none; border-radius:8px; padding:9px 14px; margin:4px 8px 4px 0; border:2px solid var(--blue); background:var(--blue); color:#fff; }
+  a.btn.ghost { background:#fff; color:var(--blue-d); }
+  a.link { color:var(--blue-d); font-weight:600; white-space:nowrap; }
+  .soon { display:inline-block; font-weight:700; color:var(--soft); margin-right:14px; }
+  a:focus-visible { outline:3px solid #f0a500; outline-offset:2px; }
+  footer { padding:6px 20px 40px; color:var(--soft); font-size:15px; }
+</style>
+</head>
+<body>
+<header><div>
+  <h1>AI for Cybersecurity: Practical Python Labs</h1>
+  <p>Hands-on labs for each chapter of <em>Guide to AI for Cybersecurity: Principles, Frameworks, and Practical Implementation</em> (Springer)</p>
+</div></header>
+<main>
+  <section class="how">
+    <strong>How the labs work</strong>
+    <ol>
+      <li>Choose a chapter and press <strong>Open the lab</strong>. It opens in Google Colab in your browser; you only need a free Google account.</li>
+      <li>Run each step in order, reading the explanation above it first.</li>
+      <li>Then try the chapter's <strong>Student challenge</strong>.</li>
+    </ol>
+    <p style="margin:12px 0 0">New to Colab? <a class="link" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/START-HERE.ipynb" target="_blank" rel="noopener">Start here</a>. The labs work best on a computer; on a phone, Colab opens but is awkward to use. All data are free, open or made up, and no paid services are needed.</p>
+  </section>
+  <div class="grid">
+<article class="card">
+<p class="num">Chapter 1</p>
+<h2>Modern Threat Landscape and AI Opportunities</h2>
+<p>Explore real exploited-vulnerability data (CISA KEV), predict ransomware use, signatures vs behaviour, ALE business case</p>
+<p class="row"><a class="btn" href="https://colab.research.google.com/assets/colab-badge.svg" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-01/ch01_threat_landscape_lab.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch01/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card">
+<p class="num">Chapter 2</p>
+<h2>Cybersecurity Frameworks in the AI Era</h2>
+<p>NIST CSF 2.0 / ISO 27001 maturity scoring, risk-weighted roadmap, AI evidence classifier</p>
+<p class="row"><a class="btn" href="https://colab.research.google.com/assets/colab-badge.svg" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-02/ch02_frameworks_lab.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch02/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card">
+<p class="num">Chapter 3</p>
+<h2>AI Security Architecture and Infrastructure</h2>
+<p>Attack paths through an AI SOC architecture, zero-trust controls, secure data pipeline with poisoning detection</p>
+<p class="row"><a class="btn" href="https://colab.research.google.com/assets/colab-badge.svg" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-03/ch03_architecture_lab.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch03/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card">
+<p class="num">Chapter 4</p>
+<h2>Machine Learning for Threat Detection</h2>
+<p>Intrusion detection with machine learning: feature engineering, ensembles, alert thresholds, hunting a new attack, explaining alerts and evasion (Exercises 4.6-4.15)</p>
+<p class="row"><a class="btn" href="https://colab.research.google.com/assets/colab-badge.svg" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-04/ch04_intrusion_detection_lab.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch04/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card">
+<p class="num">Chapter 5</p>
+<h2>Advanced Analytics and Threat Intelligence</h2>
+<p>Behaviour analytics on sign-in logs, a threat intelligence extractor with accuracy scoring, relationships, summaries and STIX 2.1 output (Lab Exercises 5.3-5.4)</p>
+<p class="row"><a class="btn" href="https://colab.research.google.com/assets/colab-badge.svg" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-05/ch05_analytics_threat_intel_lab.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch05/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card">
+<p class="num">Chapter 6</p>
+<h2>AI Security Implementation Case Studies</h2>
+<p>A phishing detector from readiness check to pilot gates, drift and ROI: an end-to-end implementation case study (Exercises 6.1-6.5)</p>
+<p class="row"><a class="btn" href="https://colab.research.google.com/assets/colab-badge.svg" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-06/ch06_phishing_case_study_lab.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch06/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card">
+<p class="num">Chapter 7</p>
+<h2>AI-Enhanced Secure SDLC and Secure Requirements Engineering</h2>
+<p>Automatically tag security requirements in a project specification: AI tagger, testability checker, gap analysis and traceability matrix (Exercises 7.3, 7.5)</p>
+<p class="row"><a class="btn" href="https://colab.research.google.com/assets/colab-badge.svg" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-07/ch07_requirements_tagger_lab.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch07/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card">
+<p class="num">Chapter 8</p>
+<h2>Threat Modelling and Secure Design for AI-Enhanced Systems</h2>
+<p>A STRIDE threat generator from a simple system diagram: AI threats mapped to MITRE ATLAS, risk heat map, controls, design changes and expert validation (Labs 1-3)</p>
+<p class="row"><a class="btn" href="https://colab.research.google.com/assets/colab-badge.svg" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-08/ch08_threat_modelling_lab.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch08/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card">
+<p class="num">Chapter 9</p>
+<h2>AI-Powered Secure Software Development and Static Code Analysis</h2>
+<p>AI vulnerability detection in source code: text matching vs structure-aware rules vs machine learning, a hybrid, and a pipeline security gate (Exercises 1-3, 6)</p>
+<p class="row"><a class="btn" href="https://colab.research.google.com/assets/colab-badge.svg" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-09/ch09_code_vulnerability_lab.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch09/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card off">
+<p class="num">Chapter 10</p>
+<h2>Security Testing, Validation and Deployment Automation</h2>
+<p>Fuzz-testing a small program, with the AI choosing which tests to run first</p>
+<p class="row"><span class="soon">Coming soon</span><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch10/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card off">
+<p class="num">Chapter 11</p>
+<h2>Secure Software Development Frameworks and Standards</h2>
+<p>A gap checker against SSDF / OWASP SAMM</p>
+<p class="row"><span class="soon">Coming soon</span><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch11/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card off">
+<p class="num">Chapter 12</p>
+<h2>Data Protection and Privacy in AI Systems</h2>
+<p>Find and blank out personal data, plus a differential privacy demo</p>
+<p class="row"><span class="soon">Coming soon</span><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch12/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card off">
+<p class="num">Chapter 13</p>
+<h2>Application Security with Machine Learning</h2>
+<p>Detect web attack patterns (SQL injection, XSS) in request logs</p>
+<p class="row"><span class="soon">Coming soon</span><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch13/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card off">
+<p class="num">Chapter 14</p>
+<h2>Secure Coding Best Practices for AI</h2>
+<p>Defending a chatbot against prompt injection, using a local model with no API key</p>
+<p class="row"><span class="soon">Coming soon</span><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch14/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card off">
+<p class="num">Chapter 15</p>
+<h2>Automated Incident Response and Orchestration</h2>
+<p>AI incident response: triage and playbooks</p>
+<p class="row"><span class="soon">Coming soon</span><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch15/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card off">
+<p class="num">Chapter 16</p>
+<h2>Ethics, Governance, Risks, Compliance and Sovereignty</h2>
+<p>A fairness check of a detection model, plus a model card</p>
+<p class="row"><span class="soon">Coming soon</span><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch16/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card off">
+<p class="num">Chapter 17</p>
+<h2>AI Security and Adversarial Defences</h2>
+<p>Fooling and poisoning a small model, then defending it</p>
+<p class="row"><span class="soon">Coming soon</span><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch17/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+<article class="card off">
+<p class="num">Chapter 18</p>
+<h2>Future Directions and Emerging Threats</h2>
+<p>A post-quantum cryptography demo or deepfake detection basics</p>
+<p class="row"><span class="soon">Coming soon</span><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch18/" target="_blank" rel="noopener">Online lesson</a></p>
+</article>
+  </div>
+</main>
+<footer>
+  These labs extend the <a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/" target="_blank" rel="noopener">interactive online course</a>. Source files: <a class="link" href="https://github.com/Muthuuk/AI-for-Cybersecurity-Labs" target="_blank" rel="noopener">GitHub repository</a>.
+</footer>
+</body>
+</html>
