@@ -12,14 +12,15 @@ They extend the [interactive online course](https://muthuuk.github.io/AI-for-Cyb
 
 ## How to use the labs
 
-1. Click an **Open in Colab** badge below. The notebook opens in Google Colab in your browser; you only need a free Google account.
-2. Run the cells in order with **Shift + Enter**, reading the explanation above each cell first.
-3. When you have finished the worked lab, open the chapter's **student challenge** notebook and try the tasks.
-4. To keep your work, use **File > Save a copy in Drive** in Colab.
+1. **Sign in to Google.** Open [accounts.google.com](https://accounts.google.com) and sign in (a free Google account is enough). Colab will not run code until you are signed in.
+2. **Open the notebook in Colab.** Click a chapter's **Open in Colab** button in the table below, or use the [lab menu](https://muthuuk.github.io/AI-for-Cybersecurity-Labs/).
+3. **Allow it to run.** The first time you run a cell, Colab shows *"Warning: This notebook was not authored by Google."* This appears for every notebook opened from GitHub. Click **Run anyway**. The labs only read public or made-up data and never ask for your passwords or files.
+4. **Run each code cell in order, from the top.** Click the round **▶ play button** at the left of a code cell, or click inside it and press **Shift + Enter**. Wait for the result to appear before you run the next cell, and read the text above each cell first. To run everything at once, use **Runtime > Run all**.
+5. **Keep your work.** Use **File > Save a copy in Drive** before you change anything; otherwise your changes are lost when you close the tab.
 
-New to Colab? Start with [START-HERE.ipynb](https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/START-HERE.ipynb).
+**If something goes wrong:** use **Runtime > Restart session**, then run the cells again from the top. Most errors come from running a cell before the ones above it.
 
-Every core lab runs on free, open or made-up data and standard Python libraries. **No paid services or API keys are needed.** You can also download the notebooks and run them in Jupyter on your own computer (`pip install -r requirements.txt`).
+New to Colab? Start with [START-HERE.ipynb](https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/START-HERE.ipynb), a five-minute practice notebook.
 
 ## The labs
 
