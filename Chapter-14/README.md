@@ -8,3 +8,5 @@
 | Student challenge | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-14/ch14_student_challenge.ipynb) |
 
 Online lessons for this chapter: https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch14/
+
+**Optional extension:** the worked lab ends with *Break your own guardrail*, an optional extension paired with KaliRange AI Range (AI-306/307, [AI 300 series](https://kalirange.com/courses/ai-range/ai-300/); [AI-400 *What Is an Agent*](https://kalirange.com/courses/ai-range/ai-400/ai-400/) (free)).

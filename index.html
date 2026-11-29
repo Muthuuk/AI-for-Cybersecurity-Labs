@@ -28,6 +28,7 @@
   .soon { display:inline-block; font-weight:700; color:var(--soft); margin-right:14px; }
   a:focus-visible { outline:3px solid #f0a500; outline-offset:2px; }
   footer { padding:6px 20px 40px; color:var(--soft); font-size:15px; }
+.extn{font-size:.88em;color:#555;border-left:3px solid #1B998B;padding-left:.6em}
 </style>
 </head>
 <body>
@@ -75,6 +76,7 @@
 <p class="num">Chapter 4</p>
 <h2>Machine Learning for Threat Detection</h2>
 <p>Intrusion detection with machine learning: feature engineering, ensembles, alert thresholds, hunting a new attack, explaining alerts and evasion (Exercises 4.6-4.15)</p>
+<p class="extn"><strong>Optional extension:</strong> What does the detector find, and what does it miss?. Reading: <a href="https://kalirange.com/courses/ai-range/ai-500/ai-500/" target="_blank" rel="noopener">AI-500 <em>AI in the SOC</em></a> (free) from KaliRange AI Range.</p>
 <p class="row"><a class="btn" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-04/ch04_intrusion_detection_lab.ipynb" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-04/ch04_student_challenge.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch04/" target="_blank" rel="noopener">Online lesson</a></p>
 </article>
 <article class="card">
@@ -87,6 +89,7 @@
 <p class="num">Chapter 6</p>
 <h2>AI Security Implementation Case Studies</h2>
 <p>A phishing detector from readiness check to pilot gates, drift and ROI: an end-to-end implementation case study (Exercises 6.1-6.5)</p>
+<p class="extn"><strong>Optional extension:</strong> Poisoning the phishing detector. Reading: AI-301 <em>Poisoned Data</em>, <a href="https://kalirange.com/courses/ai-range/ai-300/" target="_blank" rel="noopener">AI 300 series</a> from KaliRange AI Range.</p>
 <p class="row"><a class="btn" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-06/ch06_phishing_case_study_lab.ipynb" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-06/ch06_student_challenge.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch06/" target="_blank" rel="noopener">Online lesson</a></p>
 </article>
 <article class="card">
@@ -111,6 +114,7 @@
 <p class="num">Chapter 10</p>
 <h2>Security Testing, Validation and Deployment Automation</h2>
 <p>Fuzz-testing a small program: mutation and structure-aware fuzzing, coverage, crash triage, an AI choosing which tests to run first, and a regression gate</p>
+<p class="extn"><strong>Optional extension:</strong> How big must the test be?. Reading: <a href="https://kalirange.com/courses/ai-range/ai-600/ai-600/" target="_blank" rel="noopener">AI-600 <em>Why Evals</em></a> (free) from KaliRange AI Range.</p>
 <p class="row"><a class="btn" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-10/ch10_fuzzing_lab.ipynb" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-10/ch10_student_challenge.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch10/" target="_blank" rel="noopener">Online lesson</a></p>
 </article>
 <article class="card">
@@ -123,6 +127,7 @@
 <p class="num">Chapter 12</p>
 <h2>Data Protection and Privacy in AI Systems</h2>
 <p>Find and remove personal data (checked patterns and an AI name finder), pseudonyms, k-anonymity, differential privacy against a differencing attack, and DP-SGD</p>
+<p class="extn"><strong>Optional extension:</strong> Does the model remember who was in its training data?. Reading: AI-303 <em>Privacy & Leakage</em>, <a href="https://kalirange.com/courses/ai-range/ai-300/" target="_blank" rel="noopener">AI 300 series</a> from KaliRange AI Range.</p>
 <p class="row"><a class="btn" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-12/ch12_privacy_lab.ipynb" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-12/ch12_student_challenge.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch12/" target="_blank" rel="noopener">Online lesson</a></p>
 </article>
 <article class="card">
@@ -135,24 +140,28 @@
 <p class="num">Chapter 14</p>
 <h2>Secure Coding Best Practices for AI</h2>
 <p>Defending a chatbot against prompt injection with a simulated model and no API key: filters, an injection classifier, spotlighting, output canaries, least-privilege tools and the OWASP LLM Top 10</p>
+<p class="extn"><strong>Optional extension:</strong> Break your own guardrail. Reading: AI-306/307, <a href="https://kalirange.com/courses/ai-range/ai-300/" target="_blank" rel="noopener">AI 300 series</a>; <a href="https://kalirange.com/courses/ai-range/ai-400/ai-400/" target="_blank" rel="noopener">AI-400 <em>What Is an Agent</em></a> (free) from KaliRange AI Range.</p>
 <p class="row"><a class="btn" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-14/ch14_prompt_injection_lab.ipynb" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-14/ch14_student_challenge.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch14/" target="_blank" rel="noopener">Online lesson</a></p>
 </article>
 <article class="card">
 <p class="num">Chapter 15</p>
 <h2>Automated Incident Response and Orchestration</h2>
 <p>AI incident triage against vendor severity, alert correlation into an attack chain, a phishing playbook as code on a mini SOAR engine, and human approval gates</p>
+<p class="extn"><strong>Optional extension:</strong> A permission list for an incident-response agent. Reading: <a href="https://kalirange.com/courses/ai-range/ai-400/ai-400/" target="_blank" rel="noopener">AI-400 <em>What Is an Agent</em></a> (free); AI-408 <em>Safe Agents</em> from KaliRange AI Range.</p>
 <p class="row"><a class="btn" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-15/ch15_incident_response_lab.ipynb" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-15/ch15_student_challenge.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch15/" target="_blank" rel="noopener">Online lesson</a></p>
 </article>
 <article class="card">
 <p class="num">Chapter 16</p>
 <h2>Ethics, Governance, Risks, Compliance and Sovereignty</h2>
 <p>A fairness check of a detection model: proxy features, three fixes and their costs, and a model card</p>
+<p class="extn"><strong>Optional extension:</strong> Add 'how was this measured?' to the model card. Reading: <a href="https://kalirange.com/courses/ai-range/ai-600/ai-600/" target="_blank" rel="noopener">AI-600 <em>Why Evals</em></a> (free); AI-602 from KaliRange AI Range.</p>
 <p class="row"><a class="btn" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-16/ch16_fairness_model_card_lab.ipynb" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-16/ch16_student_challenge.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch16/" target="_blank" rel="noopener">Online lesson</a></p>
 </article>
 <article class="card">
 <p class="num">Chapter 17</p>
 <h2>AI Security and Adversarial Defences</h2>
 <p>Fooling and poisoning a small model, then defending it: FGSM, model extraction, label flipping, a backdoor and trigger scan, adversarial training and input squeezing</p>
+<p class="extn"><strong>Optional extension:</strong> Stealing a model through its answers. Reading: AI-304 <em>Model Theft</em>, <a href="https://kalirange.com/courses/ai-range/ai-300/" target="_blank" rel="noopener">AI 300 series</a> from KaliRange AI Range.</p>
 <p class="row"><a class="btn" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-17/ch17_adversarial_lab.ipynb" target="_blank" rel="noopener">Open the lab</a><a class="btn ghost" href="https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Labs/blob/main/Chapter-17/ch17_student_challenge.ipynb" target="_blank" rel="noopener">Student challenge</a><a class="link" href="https://muthuuk.github.io/AI-for-Cybersecurity-Principles-and-Frameworks/ch17/" target="_blank" rel="noopener">Online lesson</a></p>
 </article>
 <article class="card">

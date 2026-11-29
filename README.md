@@ -51,6 +51,23 @@ Each chapter folder contains:
 * a **student challenge** notebook, with tasks to modify and extend the application, self-checks and questions;
 * any small data files the lab needs, with their source and licence.
 
+## Optional extensions with KaliRange AI Range
+
+Eight labs end with an **optional extension** (about 30 to 90 minutes) that pairs the lab with a book from [KaliRange AI Range](https://kalirange.com/courses/ai-range/), a library of illustrated books on building and defending AI systems. The first book of every AI Range series is free to read; the rest need a KaliRange Pro plan, so those readings are optional. Each extension runs on small made-up data, so it works in Colab in a few seconds.
+
+| Ch | Extension (at the end of the worked lab) | AI Range reading |
+|---|---|---|
+| 4 | What does the detector find, and what does it miss? | [AI-500 *AI in the SOC*](https://kalirange.com/courses/ai-range/ai-500/ai-500/) (free) |
+| 6 | Poisoning the phishing detector | AI-301 *Poisoned Data*, [AI 300 series](https://kalirange.com/courses/ai-range/ai-300/) |
+| 10 | How big must the test be? | [AI-600 *Why Evals*](https://kalirange.com/courses/ai-range/ai-600/ai-600/) (free) |
+| 12 | Does the model remember who was in its training data? | AI-303 *Privacy & Leakage*, [AI 300 series](https://kalirange.com/courses/ai-range/ai-300/) |
+| 14 | Break your own guardrail | AI-306/307, [AI 300 series](https://kalirange.com/courses/ai-range/ai-300/); [AI-400 *What Is an Agent*](https://kalirange.com/courses/ai-range/ai-400/ai-400/) (free) |
+| 15 | A permission list for an incident-response agent | [AI-400 *What Is an Agent*](https://kalirange.com/courses/ai-range/ai-400/ai-400/) (free); AI-408 *Safe Agents* |
+| 16 | Add 'how was this measured?' to the model card | [AI-600 *Why Evals*](https://kalirange.com/courses/ai-range/ai-600/ai-600/) (free); AI-602 |
+| 17 | Stealing a model through its answers | AI-304 *Model Theft*, [AI 300 series](https://kalirange.com/courses/ai-range/ai-300/) |
+
+AI Range has no book on post-quantum cryptography, so Chapter 18 has no extension.
+
 ## For lecturers
 
 The labs are mapped to the book's chapters and to the exercises in the book's instructor manual, so they can be used for practical sessions, independent study or coursework. Each worked lab takes about 90 minutes and each challenge 60 to 90 minutes.
